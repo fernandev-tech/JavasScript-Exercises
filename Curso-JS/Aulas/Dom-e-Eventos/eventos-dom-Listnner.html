@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eventos Dom</title>
+    <style>
+        div#area{
+            font-family: normal 20pt Arial;
+            background-color: rgb(42, 139, 49);
+            color: white;
+            width: 200px;
+            height: 200px;
+            text-align: center;
+            line-height: 200px;
+            }
+    </style>
+</head>
+<body>
+    <div id="area" onmouseenter="" >
+        Interaja...
+
+    </div>
+    <script>
+        let box = document.getElementById('area')
+        box.addEventListener('click', clicar)
+        box.addEventListener('mouseout', sair)
+        box.addEventListener('mousemove', mover)
+
+        function clicar(){
+            box.style.background="red"
+            box.innerText="Clicou na Caixa!"
+        }
+        function sair(){
+            box.style.background="green"
+            box.innerText="Interaja..."
+        }
+        function mover(){
+            box.style.background="orange"
+            box.innerText="Está movendo acaixa!"
+        }
+    
+    </script>
+</body>
+</html>

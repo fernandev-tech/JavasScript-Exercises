@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manipulação de Dados</title>
+</head>
+<body>
+    <h1>Manipulação de Dados</h1>
+    <p>Vamos aprender a manipilar dados com JS</p>
+    <h2>Índice no Script</h2>
+    
+    <ol>
+        <li>Salvar dados numa variável</li>
+        <li>Somando dois números e formatação de Number</li>
+        <li>Formatação de String</li>
+        <li>Usando Placeholde</li>
+        <li>Outras Formatações</li>
+    </ol>
+
+    <script>
+        /*var nome = window.prompt("Digite o seu nome!")
+        window.alert("É um grande prazer conhecer-te " + nome)*/
+
+      /*  var n1 = Number(prompt("Digite um número!"))
+        var n2 = Number(prompt("Digite outro número!"))
+        var s = n1+n2
+        alert("O resultado é " + s)*/
+        
+        var nome = prompt("Qual é o seu nome?")
+        document.write(`Oi, ${nome}! O seu nome tem ${nome.length} letras <br>`)
+        document.write(`Oi, ${nome}! O seu nome em <strong>Mininúsculas</strong> é ${nome.toLowerCase()} <br>`)
+        document.write(`Oi, ${nome}! O seu nome em <strong>Maiúsculas</strong> é ${nome.toUpperCase()}`) 
+
+    </script>
+</body>
+</html>

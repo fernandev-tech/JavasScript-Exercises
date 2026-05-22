@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somando Valores</title>
+</head>
+
+<body>
+    <h1>Somando Valores</h1>
+    <input type="number" id="inp1"> +
+    <input type="number" id="inp2">
+    <button id="soma">Somar</button>
+    <div id="res">Resultado</div>
+
+    <script>
+        let somar = document.getElementById("soma")
+        somar.addEventListener('click', calcular)
+
+        function calcular() {
+
+            let inp1 = document.getElementById("inp1")
+            let inp2 = document.getElementById("inp2")
+            let res = document.getElementById("res")
+
+            let n1 = Number(inp1.value)
+            let n2 = Number(inp2.value)
+            let s = n1 + n2
+            res.innerHTML = `A soma é ${s}`
+        }
+
+
+
+
+    </script>
+</body>
+
+</html>

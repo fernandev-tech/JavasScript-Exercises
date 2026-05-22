@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Sistema de Velocidade</h1>
+    <input type="number" id="txtvel">
+    <button onclick="calcular()">Calcular Velocidade</button>
+    <div id="result">Veja aqui</div>
+
+    <script>
+
+
+        function calcular() {
+            let txtv = document.getElementById('txtvel')
+            let res = document.getElementById('result')
+
+            let vel = Number(txtv.value)
+            res.innerHTML = `Sua velocidade atual é de ${vel} km/h <br>`
+           
+            if (vel > 60.5) {
+                 res.innerHTML +=`Vocè está multado por excesso de velocidade! <br>`
+
+            }
+            res.innerHTML +="Dirija sempre com segurança!"
+
+        }
+    </script>
+</body>
+
+</html>

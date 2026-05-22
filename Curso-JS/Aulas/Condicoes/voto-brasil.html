@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voto No Brasil</title>
+</head>
+<body>
+    <h1>Programa de Voto no Brasil</h1>
+
+    <input type="number" id="insertVal">
+    <button id="botao">Verificar Voto</button>
+    <div id="preview">Visualize aqui!</div>
+
+    <script>
+        let botao = document.getElementById('botao')
+        botao.addEventListener('click', verify)
+
+        let insertVal = document.getElementById('insertVal')
+        let prev = document.getElementById('preview')
+
+
+        function verify(){
+            let insert = Number(insertVal.value)
+
+            if (insert <= 16) {
+                prev.innerHTML =`Não vota!`
+                
+            } else if(insert < 18 || insert > 65){
+                prev.innerHTML +=`Voto opcional!`
+            }
+            else{
+                prev.innerHTML +=`Voto obrigatório!`
+            }
+        }
+    </script>
+</body>
+</html>
